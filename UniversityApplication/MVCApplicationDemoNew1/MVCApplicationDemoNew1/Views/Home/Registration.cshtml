@@ -1,0 +1,39 @@
+﻿
+@{
+    ViewBag.Title = "Registration";
+}
+
+<h2>Registration</h2> <hr />
+<form method="post">
+    <p>
+        <label id="lblName" for="txtName">Name</label>
+        <input type="text" id="txtName" value="@ViewBag.Name" name="txtName" />
+        <label id="lblNameError" class="text-danger">@ViewBag.NameError</label>
+    </p>
+    <p>
+        <label id="lblGender">Gender</label>
+        <input type="radio" value="Male" id="rdoMale" 
+               name="rdoGender" 
+            @(ViewBag.SelectedGender == "Male"?"checked":"")   /> Male
+        <input type="radio" value="Female" id="rdoFemale" 
+               name="rdoGender"  
+             @(ViewBag.SelectedGender == "Female"?"checked":"") /> Female
+        <label id="lblGenderError" class="text-danger">@ViewBag.GenderError</label>
+    </p>
+    <p>
+        <label id="lblHobbies">Hobbies</label>
+        <input type="checkbox" value="Sports" id="chkSports" name="chkSports"
+               @(ViewBag.SelectedHobbies.Contains("Sports")?"checked":"")
+               /> Sports
+        <input type="checkbox" value="Travelling" id="chkTravelling" name="chkTravelling"
+                @(ViewBag.SelectedHobbies.Contains("Travelling")?"checked":"")
+               /> Travelling
+    </p>
+    <p>
+        <input type="submit" value="Submit" />
+    </p>
+    <p>
+        <label id="lblOutput">@Html.Raw(ViewBag.Output)</label>
+    </p>
+</form>
+

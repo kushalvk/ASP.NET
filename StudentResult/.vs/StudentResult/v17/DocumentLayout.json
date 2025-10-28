@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\StudentResult\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0854AF09-DCE6-49F7-9443-9DF8966DDDF2}|StudentResult\\StudentResult.csproj|d:\\m. sc. it\\.net framework\\web application\\studentresult\\studentresult\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0854AF09-DCE6-49F7-9443-9DF8966DDDF2}|StudentResult\\StudentResult.csproj|solutionrelative:studentresult\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0854AF09-DCE6-49F7-9443-9DF8966DDDF2}|StudentResult\\StudentResult.csproj|d:\\m. sc. it\\.net framework\\web application\\studentresult\\studentresult\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0854AF09-DCE6-49F7-9443-9DF8966DDDF2}|StudentResult\\StudentResult.csproj|solutionrelative:studentresult\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0854AF09-DCE6-49F7-9443-9DF8966DDDF2}|StudentResult\\StudentResult.csproj|d:\\m. sc. it\\.net framework\\web application\\studentresult\\studentresult\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0854AF09-DCE6-49F7-9443-9DF8966DDDF2}|StudentResult\\StudentResult.csproj|solutionrelative:studentresult\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\StudentResult\\StudentResult\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentResult\\Models\\Student.cs",
+              "ToolTip": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\StudentResult\\StudentResult\\Models\\Student.cs",
+              "RelativeToolTip": "StudentResult\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:49:53.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\StudentResult\\StudentResult\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "StudentResult\\Views\\Student\\Details.cshtml",
+              "ToolTip": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\StudentResult\\StudentResult\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "StudentResult\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T16:35:27.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\StudentResult\\StudentResult\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentResult\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\StudentResult\\StudentResult\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentResult\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:28:31.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

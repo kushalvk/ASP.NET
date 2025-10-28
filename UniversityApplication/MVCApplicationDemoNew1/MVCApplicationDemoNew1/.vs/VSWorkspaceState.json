@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\App_Data",
+    "\\Controllers",
+    "\\Models",
+    "\\Views",
+    "\\Views\\StudentDB"
+  ],
+  "SelectedNode": "\\Controllers\\StudentDBController.cs",
+  "PreviewInSolutionExplorer": false
+}

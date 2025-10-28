@@ -1,0 +1,66 @@
+﻿@model Sales.Models.Product 
+@{
+    ViewBag.Title = "AddModifyProduct";
+}
+
+<h2>Add Product</h2>
+
+@Html.ActionLink("All Product", "Index", "Sales")
+
+@using (Html.BeginForm("AddModifyProduct", "Sales", FormMethod.Post))
+{
+    @Html.HiddenFor(p => p.ProductID)
+
+    <div>
+        @Html.LabelFor(p => p.Name)
+        @Html.TextBoxFor(p => p.Name, new { @class = "form-control"})
+    </div>
+    
+    <br />
+    
+    <div>
+        @Html.LabelFor(p => p.Quantity)
+        @Html.TextBoxFor(p => p.Quantity, new { @class = "form-control", type = "number", min = "0" })
+    </div>
+
+    <br />
+
+    <div>
+        @Html.LabelFor(p => p.Price)
+        @Html.TextBoxFor(p => p.Price, new { @class = "form-control", type = "number", min = "0"})
+    </div>
+
+    <br />
+
+    <div>
+        @Html.LabelFor(p => p.Category)
+        @Html.DropDownListFor(p => p.Category, (IEnumerable<SelectListItem>)ViewBag.Category, "Select Category", new { @class = "form-control" })
+    </div>
+
+    <br />
+
+    <div>
+        @Html.LabelFor(p => p.PModel)
+        @Html.TextBoxFor(p => p.PModel, new {@class = "form-control"})
+    </div>
+
+    <br />
+
+    <div>
+        @Html.LabelFor(p => p.Brand)
+        @Html.TextBoxFor(p => p.Brand, new {@class = "form-control"})
+    </div>
+
+    <br />
+
+    <div>
+        @Html.LabelFor(p => p.Description)
+        @Html.TextBoxFor(p =>p.Description, new {@class = "form-control"})
+    </div>
+
+    <br />
+
+    <div>
+        <input type="submit" value="Add Product" class="btn btn-success" />
+    </div>
+}

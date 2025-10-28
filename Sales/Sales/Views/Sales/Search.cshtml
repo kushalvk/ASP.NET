@@ -1,0 +1,63 @@
+﻿@model List<Sales.Models.Product>
+@{
+    ViewBag.Title = "Search";
+    int index = 1;
+}
+
+<h2>Search</h2>
+
+@using (Html.BeginForm("Search", "Sales", FormMethod.Post))
+{
+    <div class="row">
+        <div class="col-sm-2">
+            @Html.Label("Category", new { @class = "form-label" })
+        </div>
+        <div class="col-sm-2">
+            @Html.DropDownList("categoryq", (IEnumerable<SelectListItem>)ViewBag.Category, "Select Category", new { @class = "form-control" })
+        </div>
+        <div>
+            <input type="submit" value="Search" class="btn btn-success" />
+        </div>
+    </div>
+    if (ViewBag.Output == true)
+    {
+        <table class="table table-responsive">
+            <thead>
+                <tr>
+                    <th>Index</th>
+                    <th>Name</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                    <th>Category</th>
+                    <th>Model</th>
+                    <th>Brand</th>
+                    <th>Description</th>
+                    <th>Available</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (Sales.Models.Product p in Model)
+                {
+                    <tr>
+                        <th>@index</th>
+                        <th>@p.Name</th>
+                        <th>@p.Quantity</th>
+                        <th>@p.Price</th>
+                        <th>@p.Category</th>
+                        <th>@p.PModel</th>
+                        <th>@p.Brand</th>
+                        <th>@p.Description</th>
+                        <th>@p.IsAvailable</th>
+                        <th>@Html.ActionLink("Edit", "Edit", new { id = p.ProductID }) | @Html.ActionLink("Delete", "Delete", new { id = p.ProductID }, new { onclick = "return confirm('Are you sure ?')" })</th>
+                    </tr>
+                    { index++; }
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <h3>@ViewBag.Message</h3>
+    }
+}

@@ -1,0 +1,28 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Arithmetic Operation</h2>
+
+<form action="~/Arithmetic/Index" method="post">
+    <div>
+        <label>Number 1: </label>
+        <input type="text" name="no1" placeholder="Enter a number 1" />
+    </div>
+    <div>
+        <label>Number 2: </label>
+        <input type="text" name="no2" placeholder="Enter a number 2" />
+    </div>
+    <div>
+        <input type="submit" name="btn" value="+" />
+        <input type="submit" name="btn" value="-" />
+        <input type="submit" name="btn" value="*" />
+        <input type="submit" name="btn" value="/" />
+    </div>
+    <div>
+        <label>Answare:</label>
+        <input type="text" value="@ViewBag.Result" readonly />
+    </div>
+</form>
+

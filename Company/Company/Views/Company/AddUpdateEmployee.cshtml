@@ -1,0 +1,53 @@
+﻿@model Company.Models.CompanyModel
+@{
+    ViewBag.Title = "AddUpdateEmployee";
+}
+
+@Html.ActionLink("Employee List", "Index", "Company")
+
+<h2>Employee Form</h2>
+
+@using (Html.BeginForm("AddUpdateEmployee", "Company", FormMethod.Post))
+{
+    @Html.HiddenFor(c => c.EmployeeID)
+
+    <div>
+        @Html.LabelFor(c => c.Name)
+        @Html.TextBoxFor(c => c.Name, new { @class = "form-control" })
+    </div>
+
+    <br />
+
+    <div>
+        @Html.LabelFor(c => c.Gender)
+        @Html.RadioButtonFor(c => c.Gender, "Male", new { @class = "form-check-input" }) Male
+        @Html.RadioButtonFor(c => c.Gender, "Female", new { @class = "form-check-input" }) Female
+    </div>
+
+    <br />
+
+    <div>
+        @Html.LabelFor(c => c.Experience)
+        @Html.TextBoxFor(c => c.Experience, new { @class = "form-control", type = "number", min = "0", max = "100"})
+    </div>
+
+    <br />
+
+    <div>
+        @Html.LabelFor(c => c.Designation)
+        @Html.DropDownListFor(c => c.Designation, new SelectList(ViewBag.Designation, "Value", "Text", Model.Designation), new { @class = "form-select" })
+    </div>
+
+    <br />
+
+    <div>
+        @Html.LabelFor(c => c.Salary)
+        @Html.TextBoxFor(c => c.Salary, new { @class = "form-control", type = "number", min = "0"})
+    </div>
+
+    <br />
+
+    <div class="mt-1">
+        <input type="submit" value="Add Employee" class="btn btn-success" />
+    </div>
+}

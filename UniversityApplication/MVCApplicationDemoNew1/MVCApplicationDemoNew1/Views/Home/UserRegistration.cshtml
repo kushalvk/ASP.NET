@@ -1,0 +1,42 @@
+﻿@model MVCApplicationDemoNew1.Models.RegistrationUser
+@{
+    ViewBag.Title = "UserRegistration";
+}
+<h2>User Registration</h2>
+@using (Html.BeginForm("UserRegistration", "Home", FormMethod.Post))
+{
+    <div>
+        @Html.LabelFor(u => u.Name)
+        @Html.TextBoxFor(u => u.Name, new {@class="form-control"})
+    </div>
+    <div>
+        @Html.LabelFor(u => u.Email)
+        @Html.TextBoxFor(u => u.Email, new { @class = "form-control", type = "email" })
+    </div>
+    <div>
+        @Html.LabelFor(u => u.Age, new {@class="form-label"})
+        @Html.TextBoxFor(u => u.Age,new { @class="form-control",
+                                            type="number",min="1",max="100" })
+
+    </div>
+    <div>
+        <label>Gender:</label>
+        @Html.RadioButtonFor(u => u.Gender, "Male") Male
+        @Html.RadioButtonFor(u => u.Gender, "Female") Female
+    </div>
+    <div>
+        @Html.LabelFor(u => u.Country)
+        @Html.DropDownListFor(u => u.Country, 
+       (List<SelectListItem>)ViewBag.Countries,
+        "Select Country", new { @class = "form-select" })
+    </div>
+    <div><button type="submit" class="btn btn-primary">Registration</button></div>
+    if (ViewBag.Success)
+    {
+        <p class="text-success">You are register successfully</p>
+    }
+    else
+    {
+        <p class="text-danger">Fill the required field (User Name)</p>
+    }
+}

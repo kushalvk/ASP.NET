@@ -1,0 +1,49 @@
+﻿@model List<UniversityDatabase.Models.Student>
+@{
+    ViewBag.Title = "Index";
+    int index = 1;
+}
+
+<h2>Student List</h2>
+
+@Html.ActionLink("Add Student", "AddModifyStudent", "University");
+@Html.ActionLink("Search", "Search", "University");
+
+<hr />
+
+<table class="table table-responsive">
+    <thead>
+        <tr>
+            <th>Index</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Division</th>
+            <th>Sem</th>
+            <th>Sub1</th>
+            <th>Sub2</th>
+            <th>Sub3</th>
+            <th>Total</th>
+            <th>Percentage</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (UniversityDatabase.Models.Student s in Model)
+            {
+                <tr>
+                    <th>@index</th>
+                    <th>@s.Name</th>
+                    <th>@s.Gender</th>
+                    <th>@s.Class</th>
+                    <th>@s.Sem</th>
+                    <th>@s.Sub1</th>
+                    <th>@s.Sub2</th>
+                    <th>@s.Sub3</th>
+                    <th>@s.Total</th>
+                    <th>@s.Percentage</th>
+                    <th>@Html.ActionLink("Edit", "Edit", new { id = s.SrudentID }) | @Html.ActionLink("Delete", "Delete", new { id = s.SrudentID }, new {onClick="return confirm('Are you sure?')"})</th>
+                </tr>
+            { index++; }
+        }
+    </tbody>
+</table>

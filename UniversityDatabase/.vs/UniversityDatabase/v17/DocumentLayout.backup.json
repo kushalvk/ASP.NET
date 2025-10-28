@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_KUSHAL_ONEDRIVE_DOCUMENTS_STUDENT.MDF/True/SqlTable/dbo.Student.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|d:\\m. sc. it\\sem_1\\.net framework\\web application\\universitydatabase\\universitydatabase\\views\\university\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|solutionrelative:universitydatabase\\views\\university\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\universitydatabase\\views\\university\\addmodifystudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|solutionrelative:universitydatabase\\views\\university\\addmodifystudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\universitydatabase\\views\\university\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|solutionrelative:universitydatabase\\views\\university\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\universitydatabase\\controllers\\universitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|solutionrelative:universitydatabase\\controllers\\universitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\universitydatabase\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A8A039C-4E01-47AC-B76C-917B1C4AAC9C}|UniversityDatabase\\UniversityDatabase.csproj|solutionrelative:universitydatabase\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dbo.Student [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_KUSHAL_ONEDRIVE_DOCUMENTS_STUDENT.MDF/True/SqlTable/dbo.Student.sql",
+              "ToolTip": "dbo.Student [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-18T07:03:22.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Views\\University\\Search.cshtml",
+              "RelativeDocumentMoniker": "UniversityDatabase\\Views\\University\\Search.cshtml",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Views\\University\\Search.cshtml",
+              "RelativeToolTip": "UniversityDatabase\\Views\\University\\Search.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwD0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T06:30:17.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddModifyStudent.cshtml",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Views\\University\\AddModifyStudent.cshtml",
+              "RelativeDocumentMoniker": "UniversityDatabase\\Views\\University\\AddModifyStudent.cshtml",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Views\\University\\AddModifyStudent.cshtml",
+              "RelativeToolTip": "UniversityDatabase\\Views\\University\\AddModifyStudent.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwE0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T11:30:20.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Views\\University\\Index.cshtml",
+              "RelativeDocumentMoniker": "UniversityDatabase\\Views\\University\\Index.cshtml",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Views\\University\\Index.cshtml",
+              "RelativeToolTip": "UniversityDatabase\\Views\\University\\Index.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwCQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T11:04:49.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UniversityController.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Controllers\\UniversityController.cs",
+              "RelativeDocumentMoniker": "UniversityDatabase\\Controllers\\UniversityController.cs",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Controllers\\UniversityController.cs",
+              "RelativeToolTip": "UniversityDatabase\\Controllers\\UniversityController.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAIwMoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T10:48:57.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "UniversityDatabase\\Models\\Student.cs",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\UniversityDatabase\\UniversityDatabase\\Models\\Student.cs",
+              "RelativeToolTip": "UniversityDatabase\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T10:08:27.862Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

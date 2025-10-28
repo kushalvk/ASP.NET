@@ -1,0 +1,66 @@
+﻿@model StudentResult.Models.Student
+@{
+    ViewBag.Title = "Details";
+}
+
+@using (Html.BeginForm())
+{
+    <div>
+        <div>
+            @Html.LabelFor(m => m.Name)
+            @Html.TextBoxFor(m => m.Name, new { @class = "form-control", placeholder = "Enter Name" })
+            @Html.ValidationMessageFor(m => m.Name)
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Semester)
+            @Html.TextBoxFor(m => m.Semester, new { type = "number", min = "1", max = "6", @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.Semester)
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Class)
+            @Html.DropDownListFor(m => m.Class, (SelectList)ViewBag.Classes, "-- Select Class --", new { @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.Class)
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Sub1, "Subject 1 Marks")
+            @Html.TextBoxFor(m => m.Sub1, new { type = "number", min = "1", max = "100", @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.Sub1)
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Sub2, "Subject 2 Marks")
+            @Html.TextBoxFor(m => m.Sub2, new { type = "number", min = "1", max = "100", @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.Sub2)
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Sub3, "Subject 3 Marks")
+            @Html.TextBoxFor(m => m.Sub3, new { type = "number", min = "1", max = "100", @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.Sub3)
+        </div>
+
+        <br />
+        <button type="submit" class="btn btn-primary">Calculate</button>
+    </div>
+}
+
+@if (ViewBag.Result != null)
+{
+    var s = ViewBag.Result as StudentResult.Models.Student;
+    <hr />
+    <h3>Student Result</h3>
+    <table cellpadding="5">
+        <tr><th>Name</th><td>@s.Name</td></tr>
+        <tr><th>Semester</th><td>@s.Semester</td></tr>
+        <tr><th>Class</th><td>@s.Class</td></tr>
+        <tr><th>Subject 1</th><td>@s.Sub1</td></tr>
+        <tr><th>Subject 2</th><td>@s.Sub2</td></tr>
+        <tr><th>Subject 3</th><td>@s.Sub3</td></tr>
+        <tr><th>Total</th><td>@s.Total</td></tr>
+        <tr><th>Percentage</th><td>@s.Percentage %</td></tr>
+    </table>
+}
+

@@ -1,0 +1,62 @@
+﻿@model EmployeeSalaryMVC.Models.Employee
+@{
+    ViewBag.Title = "Create Employee";
+}
+
+<h2>Employee Salary Details</h2>
+
+@using (Html.BeginForm("Create", "Employee", FormMethod.Post))
+{
+    <div>
+        <div>
+            @Html.LabelFor(m => m.Name)
+            @Html.TextBoxFor(m => m.Name, new { @class = "form-control", placeholder = "Enter Employee Name" })
+            @Html.ValidationMessageFor(m => m.Name)
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Experience)
+            @Html.TextBoxFor(m => m.Experience, new { type = "number", min = "0", @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.Experience)
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Designation)
+            @Html.DropDownListFor(m => m.Designation, (SelectList)ViewBag.Designations, "-- Select Designation --", new { @class = "form-control" })
+            @Html.ValidationMessageFor(m => m.Designation)
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Gender)
+            <br />
+            @Html.RadioButtonFor(m => m.Gender, "Male") Male
+            @Html.RadioButtonFor(m => m.Gender, "Female") Female
+            @Html.RadioButtonFor(m => m.Gender, "Other") Other
+            @Html.ValidationMessageFor(m => m.Gender)
+        </div>
+
+        <div>
+            @Html.LabelFor(m => m.Salary)
+            @Html.TextBoxFor(m => m.Salary, new { type = "number", min = "10000", @class = "form-control", placeholder = "Enter Salary" })
+            @Html.ValidationMessageFor(m => m.Salary)
+        </div>
+
+        <br />
+        <button type="submit" class="btn btn-primary">Calculate</button>
+    </div>
+}
+
+@if (Model != null && Model.NetSalary > 0)
+{
+    <hr />
+    <h3>Employee Details</h3>
+    <table border="1" cellpadding="5">
+        <tr><th>Name</th><td>@Model.Name</td></tr>
+        <tr><th>Experience</th><td>@Model.Experience Years</td></tr>
+        <tr><th>Designation</th><td>@Model.Designation</td></tr>
+        <tr><th>Gender</th><td>@Model.Gender</td></tr>
+        <tr><th>Salary</th><td>@Model.Salary</td></tr>
+        <tr><th>Bonus</th><td>@Model.Bonus</td></tr>
+        <tr><th>Net Salary</th><td>@Model.NetSalary</td></tr>
+    </table>
+}

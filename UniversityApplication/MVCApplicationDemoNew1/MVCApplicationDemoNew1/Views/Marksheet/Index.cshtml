@@ -1,0 +1,86 @@
+﻿@model MVCApplicationDemoNew1.Models.Student
+@{
+    ViewBag.Title = "Index";
+}
+<h2>Marksheet</h2>
+<form action="~/Marksheet/Index" method="post"></form>
+@using (Html.BeginForm("Index", "Marksheet", FormMethod.Post))
+{
+    <div>
+        @Html.LabelFor(stud => stud.Name)
+        @Html.TextBoxFor(stud => stud.Name, new { @class = "form-control" })
+    </div>
+    <div>
+        @Html.LabelFor(stud => stud.Gender)
+        @Html.RadioButtonFor(stud => stud.Gender, "Male", 
+       new { @class = "form-check-input" }) M
+        @Html.RadioButtonFor(stud => stud.Gender, "Female", 
+       new { @class = "form-check-input" }) F
+    </div>
+    <div>
+        @Html.LabelFor(stud => stud.Sem)
+        @Html.TextBoxFor(stud => stud.Sem, new
+        {
+            @class = "form-control",
+            type = "number",
+            min = "1",
+            max = "6"
+        })
+    </div>
+    <div>
+        @Html.LabelFor(u => u.Class)
+        @Html.DropDownListFor(u => u.Class,
+       new SelectList(ViewBag.Division, "Value","Text",Model.Class),
+         new { @class = "form-select" })
+    </div>
+    <div>
+        @Html.LabelFor(stud => stud.Sub1)
+        @Html.TextBoxFor(stud => stud.Sub1, new
+        {
+            @class = "form-control",
+            type = "number",
+            min = "1",
+            max = "100"
+        })
+    </div>
+    <div>
+        @Html.LabelFor(stud => stud.Sub2)
+        @Html.TextBoxFor(stud => stud.Sub2, new
+        {
+            @class = "form-control",
+            type = "number",
+            min = "1",
+            max = "100"
+        })
+    </div>
+    <div>
+        @Html.LabelFor(stud => stud.Sub3)
+        @Html.TextBoxFor(stud => stud.Sub3, new
+        {
+            @class = "form-control",
+            type = "number",
+            min = "1",
+            max = "100"
+        })
+    </div>
+    <div class="mt-1">
+        <input type="submit" value="Submit" class="btn btn-success"/>
+    </div>
+    if (ViewBag.IsDisplay)
+    {
+        <hr />
+    <div>
+        <h3>Result</h3>
+        Name : @Model.Name <br />
+        Division : @Model.Class <br />
+        Subject 1 : @Model.Sub1 <br />
+        Subject 2: @Model.Sub2 <br />
+        Subject 3: @Model.Sub3 <br />
+        Total : @Model.Total <br />
+        Percentage : @Model.Percentage
+    </div>
+        }
+    }
+
+
+

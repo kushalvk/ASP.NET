@@ -1,0 +1,66 @@
+﻿@model List<Company.Models.CompanyModel>
+@{
+    ViewBag.Title = "Search";
+    int index = 1;
+    string selectedGender = ViewBag.SelectedGender as string;
+}
+
+<h2>Search</h2>
+
+@using (Html.BeginForm("Search", "Company", FormMethod.Post))
+{
+    <div class="row">
+        <div class="col-sm-2">
+            @Html.Label("Gender", new { @class = "form-label" })
+        </div>
+        <div class="col-sm-4">
+            @Html.RadioButton("gender", "All", selectedGender == "All", new { @class = "form-check-input", @onchange = "this.form.submit();" }) All
+            @Html.RadioButton("gender", "Male", selectedGender == "Male", new { @class = "form-check-input", @onchange = "this.form.submit();" }) Male
+            @Html.RadioButton("gender", "Female", selectedGender == "Female", new { @class = "form-check-input", @onchange = "this.form.submit();" }) Female
+        </div>
+        <div class="col-sm-2">
+            @Html.ActionLink("Employee List", "Index", "Company")
+        </div>
+    </div>
+    if (ViewBag.Output == true)
+    {
+        <table class="table table-responsive">
+            <thead>
+                <tr>
+                    <th>Index</th>
+                    <th>Name</th>
+                    <th>Gender</th>
+                    <th>Experience</th>
+                    <th>Designation</th>
+                    <th>Salary</th>
+                    <th>Bonus</th>
+                    <th>Net Salary</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (Company.Models.CompanyModel c in Model)
+                {
+                    <tr>
+                        <td>@index</td>
+                        <td>@c.Name</td>
+                        <td>@c.Gender</td>
+                        <td>@c.Experience</td>
+                        <td>@c.Designation</td>
+                        <td>@c.Salary</td>
+                        <td>@c.Bonus</td>
+                        <td>@c.NetSalary</td>
+                        <td>
+                            @Html.ActionLink("Edit", "Edit", new { id = c.EmployeeID }) |
+                        @Html.ActionLink("Delete", "Delete", new { id = c.EmployeeID },
+                            new { onClick = "return confirm('Are you sure?')" })
+                    </td>
+                </tr>
+                { index++; }
+            }
+            </tbody>
+        </table>
+    } else
+    {
+        <h3>@ViewBag.Message</h3>
+    }
+}

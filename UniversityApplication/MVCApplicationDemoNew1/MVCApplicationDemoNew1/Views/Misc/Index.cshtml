@@ -1,0 +1,18 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Welcome @ViewBag.Name</h2>
+
+<form action="~/Misc/Index" method="post">
+    <div>
+        Name: <input type="text" id="txtName" name="txtName" value="@ViewBag.NameDisplay">
+        <label class="text-danger" id="lblError">@ViewBag.NameError</label>
+    </div>
+    <hr class="border border-2 border-danger" />
+    <div>
+        <input type="submit" value="Submit" />
+        <label>@ViewBag.Name</label>
+    </div>
+</form>

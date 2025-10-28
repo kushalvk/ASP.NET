@@ -1,0 +1,50 @@
+﻿@model List<MVCApplicationDemoNew1.Models.Student>
+@{
+    ViewBag.Title = "Index";
+    int index = 1;
+}
+<h2>Student List</h2>
+@Html.ActionLink("Add Student", "AddModifyStudent","StudentDB")
+@Html.ActionLink("Search","Search","StudentDB")
+<hr />
+<table class="table table-responsive">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Division</th>
+            <th>Sem</th>
+            <th>Sub1</th>
+            <th>Sub2</th>
+            <th>Sub3</th>
+            <th>Total</th>
+            <th>Percentage</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (MVCApplicationDemoNew1.Models.Student s in Model)
+        {
+            <tr>
+                <td>@index</td>
+                <td>@s.Name</td>
+                <td>@s.Gender</td>
+                <td>@s.Class</td>
+                <td>@s.Sem</td>
+                <td>@s.Sub1</td>
+                <td>@s.Sub2</td>
+                <td>@s.Sub3</td>
+                <td>@s.Total</td>
+                <td>@s.Percentage</td>
+                <td>@Html.ActionLink("Edit","Edit",
+                   new { id = s.StudentId }) | 
+                @Html.ActionLink("Delete","Delete",
+               new { id = s.StudentId }, 
+               new {onclick="return confirm('Are you sure want to delete?')"})
+                </td>
+            </tr>
+            {index++; }
+        }
+    </tbody>
+</table>

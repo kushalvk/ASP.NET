@@ -1,0 +1,46 @@
+﻿@model List<Company.Models.CompanyModel>
+@{
+    ViewBag.Title = "Index";
+    int index = 1;
+}
+
+<h2>Index</h2>
+
+@Html.ActionLink("Add Employee", "AddUpdateEmployee", "Company");
+@Html.ActionLink("Search Employee", "Search", "Company");
+
+<hr />
+
+<table class="table table-responsive">
+    <thead>
+        <tr>
+            <th>Index</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Experience</th>
+            <th>Designation</th>
+            <th>Salary</th>
+            <th>Bonus</th>
+            <th>Net Salary</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (Company.Models.CompanyModel c in Model)
+            {
+                <tr>
+                    <td>@index</td>
+                    <td>@c.Name</td>
+                    <td>@c.Gender</td>
+                    <td>@c.Experience</td>
+                    <td>@c.Designation</td>
+                    <td>@c.Salary</td>
+                    <td>@c.Bonus</td>
+                    <td>@c.NetSalary</td>
+                    <td>@Html.ActionLink("Edit", "Edit", new { id = c.EmployeeID }) | 
+                    @Html.ActionLink("Delete", "Delete", new { id = c.EmployeeID }, 
+                        new { onClick = "return confirm('Are you sure?')" })</td>
+                </tr>
+            { index++; }
+        }
+    </tbody>
+</table>

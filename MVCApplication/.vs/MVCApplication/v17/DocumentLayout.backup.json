@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\MVCApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5A4688-F123-4876-A613-21F644A6FD3D}|MVCApplication\\MVCApplication.csproj|d:\\m. sc. it\\.net framework\\web application\\mvcapplication\\mvcapplication\\views\\welcome\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC5A4688-F123-4876-A613-21F644A6FD3D}|MVCApplication\\MVCApplication.csproj|solutionrelative:mvcapplication\\views\\welcome\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5A4688-F123-4876-A613-21F644A6FD3D}|MVCApplication\\MVCApplication.csproj|d:\\m. sc. it\\.net framework\\web application\\mvcapplication\\mvcapplication\\controllers\\welcomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5A4688-F123-4876-A613-21F644A6FD3D}|MVCApplication\\MVCApplication.csproj|solutionrelative:mvcapplication\\controllers\\welcomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5A4688-F123-4876-A613-21F644A6FD3D}|MVCApplication\\MVCApplication.csproj|d:\\m. sc. it\\.net framework\\web application\\mvcapplication\\mvcapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5A4688-F123-4876-A613-21F644A6FD3D}|MVCApplication\\MVCApplication.csproj|solutionrelative:mvcapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\MVCApplication\\MVCApplication\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCApplication\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\MVCApplication\\MVCApplication\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVCApplication\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:41:39.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Welcome.cshtml",
+              "DocumentMoniker": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\MVCApplication\\MVCApplication\\Views\\Welcome\\Welcome.cshtml",
+              "RelativeDocumentMoniker": "MVCApplication\\Views\\Welcome\\Welcome.cshtml",
+              "ToolTip": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\MVCApplication\\MVCApplication\\Views\\Welcome\\Welcome.cshtml",
+              "RelativeToolTip": "MVCApplication\\Views\\Welcome\\Welcome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T11:29:55.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WelcomeController.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\MVCApplication\\MVCApplication\\Controllers\\WelcomeController.cs",
+              "RelativeDocumentMoniker": "MVCApplication\\Controllers\\WelcomeController.cs",
+              "ToolTip": "D:\\M. Sc. IT\\.NET Framework\\Web Application\\MVCApplication\\MVCApplication\\Controllers\\WelcomeController.cs",
+              "RelativeToolTip": "MVCApplication\\Controllers\\WelcomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAzwBkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:27:15.997Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

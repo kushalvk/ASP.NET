@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_KUSHAL_ONEDRIVE_DOCUMENTS_STUDENT.MDF/True/SqlTable/dbo.Company.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|d:\\m. sc. it\\sem_1\\.net framework\\web application\\company\\company\\views\\company\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|solutionrelative:company\\views\\company\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\company\\views\\company\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|solutionrelative:company\\views\\company\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\company\\views\\company\\addupdateemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|solutionrelative:company\\views\\company\\addupdateemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\company\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|solutionrelative:company\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\company\\models\\companymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|solutionrelative:company\\models\\companymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\company\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FFE8817-A6E8-44BE-9047-8B274BE2BB24}|Company\\Company.csproj|solutionrelative:company\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dbo.Company [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_KUSHAL_ONEDRIVE_DOCUMENTS_STUDENT.MDF/True/SqlTable/dbo.Company.sql",
+              "ToolTip": "dbo.Company [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-18T07:36:08.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Views\\Company\\Search.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Company\\Search.cshtml",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Views\\Company\\Search.cshtml",
+              "RelativeToolTip": "Company\\Views\\Company\\Search.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwCoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T07:15:56.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddUpdateEmployee.cshtml",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Views\\Company\\AddUpdateEmployee.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Company\\AddUpdateEmployee.cshtml",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Views\\Company\\AddUpdateEmployee.cshtml",
+              "RelativeToolTip": "Company\\Views\\Company\\AddUpdateEmployee.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T04:43:35.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Views\\Company\\Index.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Company\\Index.cshtml",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Views\\Company\\Index.cshtml",
+              "RelativeToolTip": "Company\\Views\\Company\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T04:11:16.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "Company\\Controllers\\CompanyController.cs",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "Company\\Controllers\\CompanyController.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAswMYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:48:01.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Company\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Company\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:47:29.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CompanyModel.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Models\\CompanyModel.cs",
+              "RelativeDocumentMoniker": "Company\\Models\\CompanyModel.cs",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\Company\\Company\\Models\\CompanyModel.cs",
+              "RelativeToolTip": "Company\\Models\\CompanyModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T17:23:36.578Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+﻿
+@{
+    ViewBag.Title = "Welcome";
+}
+
+<h2>
+    @(
+        @ViewBag.NewUsername != null ? null : "Welcome " + @ViewBag.Username
+    )
+</h2>
+
+<form action="~/Welcome/UpdateUsername" method="post">
+    <input type="text" name="username" placeholder="Enter Your New Username" />
+    <input type="submit" value="Submit" />
+</form>
+
+<h2>@ViewBag.NewUsername</h2>
+
+<h1>Student Ragistration Form</h1>
+
+<form action="~/Welcome/StudentForm" method="post">
+    Name: <input type="text" name="name" placeholder="Enter Your Name" />
+    <br /><br />
+
+    Email: <input type="text" name="email" placeholder="Enter Your Email" />
+    <br /><br />
+
+    Gender:
+    <input type="radio" name="gender" value="Male" /> Male
+    <input type="radio" name="gender" value="Female" /> Female
+    <input type="radio" name="gender" value="Other" /> Other
+    <br /><br />
+
+    Student ID: <input type="text" name="stdid" placeholder="Enter Student ID" />
+    <br /><br />
+
+    Div: <input type="text" name="div" placeholder="Enter Your Division" />
+    <br /><br />
+
+    <input type="submit" value="Submit" />
+</form>
+
+<h4> @ViewBag.name </h4>
+<h4> @ViewBag.email </h4>
+<h4> @ViewBag.gender </h4>
+<h4> @ViewBag.stdid </h4>
+<h4> @ViewBag.div </h4>

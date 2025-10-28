@@ -1,0 +1,47 @@
+﻿@model List<Sales.Models.Product>
+@{
+    ViewBag.Title = "Index";
+    int Index = 1;
+}
+
+<h2>All Products</h2>
+
+@Html.ActionLink("Add Product", "AddModifyProduct", "Sales");
+@Html.ActionLink("Search Product", "Search", "Sales");
+
+<hr />
+
+<table class="table table-responsive">
+    <thead>
+        <tr>
+            <th>Index</th>
+            <th>Name</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Category</th>
+            <th>Model</th>
+            <th>Brand</th>
+            <th>Description</th>
+            <th>Available</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (Sales.Models.Product p in Model)
+            {
+                <tr>
+                    <th>@Index</th>
+                    <th>@p.Name</th>
+                    <th>@p.Quantity</th>
+                    <th>@p.Price</th>
+                    <th>@p.Category</th>
+                    <th>@p.PModel</th>
+                    <th>@p.Brand</th>
+                    <th>@p.Description</th>
+                    <th>@p.IsAvailable</th>
+                    <th>@Html.ActionLink("Edit", "Edit", new { id = p.ProductID }) | @Html.ActionLink("Delete", "Delete", new { id = p.ProductID }, new { onclick = "return confirm('Are you sure ?')" })</th>
+                </tr>
+            { Index++; }
+        }
+    </tbody>
+</table>

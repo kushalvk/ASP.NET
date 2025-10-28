@@ -1,0 +1,17 @@
+﻿
+@{
+    ViewBag.Title = "welcome";
+}
+
+<h2>Welcome @ViewBag.Name</h2>
+<form action="~/Home/welcome" method="post">
+    <p>
+        <label id="lblName" for="txtName">Name</label>
+        <input type="text" id="txtName" name="txtName" 
+               value="@ViewBag.Name" />
+    </p>
+    <p>
+        <input type="submit" value="Submit" />
+        <label id="lblOutput">@ViewBag.Output</label>
+    </p>
+</form>

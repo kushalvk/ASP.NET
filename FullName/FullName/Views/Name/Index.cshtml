@@ -1,0 +1,15 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+<form action="~/Name/NameGenerator" method="post">
+    <h2>Fill A Form</h2>
+    First Name: <input type="text" name="fName" placeholder="Enter First Name" />
+    Middle Name: <input type="text" name="mName" placeholder="Enter Middle Name" />
+    Last Name: <input type="text" name="lName" placeholder="Enter Last Name" />
+
+    <button type="submit">Submit</button>
+</form>
+
+<h2>@ViewBag.FullName</h2>

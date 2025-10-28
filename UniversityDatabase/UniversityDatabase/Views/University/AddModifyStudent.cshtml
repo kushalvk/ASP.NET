@@ -1,0 +1,91 @@
+﻿@model UniversityDatabase.Models.Student
+@{
+    ViewBag.Title = "AddModifyStudent";
+}
+
+@Html.ActionLink("Student List", "Index", "University")
+
+<h2>Marksheet</h2>
+
+@using (Html.BeginForm("AddModifyStudent", "University", FormMethod.Post))
+{
+    @Html.HiddenFor(s => s.SrudentID);
+    <div>
+        @Html.LabelFor(Stud => Stud.Name)
+        @Html.TextBoxFor(Stud => Stud.Name, new { @class = "form-control" })
+    </div>
+    <br />
+    <div>
+        @Html.LabelFor(s => s.Gender)
+        @Html.RadioButtonFor(s => s.Gender, "Male", new { @class = "form-check-input" }) Male
+        @Html.RadioButtonFor(s => s.Gender, "Female", new { @class = "form-check-input" }) Female
+    </div>
+    <br />
+    <div>
+        @Html.LabelFor(s => s.Sem)
+        @Html.TextBoxFor(s => s.Sem, new
+        {
+            @class = "form-control",
+            type = "number",
+            min = "1",
+            max = "4"
+        })
+    </div>
+    <br />
+    <div>
+        @Html.LabelFor(u => u.Class)
+        @Html.DropDownListFor(s => s.Class, new SelectList(ViewBag.Division, "Value", "Text", Model.Class), new { @class = "form-select" })
+    </div>
+    <br />
+    <div>
+        @Html.LabelFor(s => s.Sub1)
+        @Html.TextBoxFor(s => s.Sub1, new
+        {
+            @class = "form-controle",
+            type = "number",
+            min = "1",
+            max = "100"
+        })
+    </div>
+    <br />
+    <div>
+        @Html.LabelFor(s => s.Sub2)
+        @Html.TextBoxFor(s => s.Sub2, new
+        {
+            @class = "form-controle",
+            type = "number",
+            min = "1",
+            max = "100"
+        })
+    </div>
+    <br />
+    <div>
+        @Html.LabelFor(s => s.Sub3)
+        @Html.TextBoxFor(s => s.Sub3, new
+        {
+            @class = "form-controle",
+            type = "number",
+            min = "1",
+            max = "100"
+        })
+    </div>
+    <br />
+    <div class="mt-1">
+        <input type="submit" value="Check Result" class="btn btn-success" />
+    </div>
+    <br />
+    if (ViewBag.IsDisplay)
+    {
+        <hr />
+        <div>
+            <h3>Result</h3>
+            Name: @Model.Name <br />
+            Division: @Model.Class <br />
+            Subject 1: @Model.Sub1 <br />
+            Subject 2: @Model.Sub2 <br />
+            Subject 3: @Model.Sub3 <br />
+            Total: @Model.Total <br />
+            Percentage: @Model.Percentage <br />
+        </div>
+    }
+}

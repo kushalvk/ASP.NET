@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\StringOperation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3984139-D6D5-49F8-B466-BD725F184208}|StringOperation\\StringOperation.csproj|D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\StringOperation\\stringoperation\\apppage\\string.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{C3984139-D6D5-49F8-B466-BD725F184208}|StringOperation\\StringOperation.csproj|solutionrelative:stringoperation\\apppage\\string.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3984139-D6D5-49F8-B466-BD725F184208}|StringOperation\\StringOperation.csproj|d:\\m. sc. it\\sem_1\\.net framework\\web application\\stringoperation\\stringoperation\\apppage\\string.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3984139-D6D5-49F8-B466-BD725F184208}|StringOperation\\StringOperation.csproj|solutionrelative:stringoperation\\apppage\\string.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "String.aspx.cs",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\StringOperation\\StringOperation\\AppPage\\String.aspx.cs",
+              "RelativeDocumentMoniker": "StringOperation\\AppPage\\String.aspx.cs",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\StringOperation\\StringOperation\\AppPage\\String.aspx.cs",
+              "RelativeToolTip": "StringOperation\\AppPage\\String.aspx.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:48:37.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "String.aspx",
+              "DocumentMoniker": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\StringOperation\\StringOperation\\AppPage\\String.aspx",
+              "RelativeDocumentMoniker": "StringOperation\\AppPage\\String.aspx",
+              "ToolTip": "D:\\M. Sc. IT\\Sem_1\\.NET Framework\\Web Application\\StringOperation\\StringOperation\\AppPage\\String.aspx",
+              "RelativeToolTip": "StringOperation\\AppPage\\String.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-21T15:42:18.212Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
